@@ -1,0 +1,21 @@
+{
+  "repo": "zebradesigner-3-windows-guide-setup",
+  "product": "ZebraDesigner 3 Windows Guide",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "zebradesigner-3",
+    "zebradesigner-3-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "ZebraDesigner 3 Windows Guide Setup"
+}
